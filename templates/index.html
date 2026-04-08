@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Mask Detection</title>
+    <style>
+        body {
+            text-align: center;
+            background: #121212;
+            color: white;
+            font-family: Arial;
+        }
+        img {
+            margin-top: 20px;
+            border: 4px solid #00ff99;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>😷 Face Mask Detection System</h1>
+    <p>Real-time detection using Flask + OpenCV + CNN</p>
+    <img src="{{ url_for('video_feed') }}" width="720">
+</body>
+</html>

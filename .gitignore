@@ -1,0 +1,11 @@
+__pycache__/
+
+*.pyc
+*.pyo
+*.pyd
+*.keras
+*.h5
+*.ipynb_checkpoints/
+env/
+maskenv/
+dataset/
